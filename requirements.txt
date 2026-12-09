@@ -1,0 +1,73 @@
+#Banking Relationship Manager AI Assistant
+# Target runtime: Python 3.14
+#
+# Install:
+#   python -m pip install --upgrade pip
+#   pip install -r requirements.txt
+#
+# Note:
+# Package support for Python 3.14 varies. If installation fails, check the
+# package's current Python classifiers and use a supported Python version
+# rather than forcing incompatible dependency versions.
+
+# -----------------------------
+# Core application and API
+# -----------------------------
+streamlit
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+pydantic-settings
+python-dotenv
+httpx
+tenacity
+
+# -----------------------------
+# LangChain and RAG
+# -----------------------------
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-text-splitters
+langchain-chroma
+
+# -----------------------------
+# Azure OpenAI integration
+# -----------------------------
+openai
+azure-identity
+
+# -----------------------------
+# Document ingestion and parsing
+# -----------------------------
+pymupdf
+python-docx
+pandas
+openpyxl
+
+# -----------------------------
+# Embeddings, vector database, retrieval
+# -----------------------------
+chromadb
+rank-bm25
+numpy
+
+# Optional reranking dependencies:
+# Uncomment only if you implement local Cross-Encoder reranking.
+# sentence-transformers
+# torch
+
+# -----------------------------
+# Database
+# -----------------------------
+sqlalchemy
+psycopg[binary]
+
+# -----------------------------
+# Testing and code quality
+# -----------------------------
+pytest
+pytest-asyncio
+ruff
