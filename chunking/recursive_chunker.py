@@ -19,3 +19,5 @@ class RecursiveChunker:
             chunks.append(text[start:end])
             start = end
         return chunks
+
+        # read tehe file 
