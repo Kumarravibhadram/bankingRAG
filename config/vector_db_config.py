@@ -1,4 +1,4 @@
-chromaDb = {
-    "enabled": True,
-    "persist_directory": "data\\chroma"
-}
+from config import settings
+
+VECTOR_DIR = settings.VECTOR_DIR
+COLLECTION_NAME = "loan_document_collection"

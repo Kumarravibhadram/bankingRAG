@@ -1,9 +1,6 @@
-# user open ai embedding configuration
-from langchain_openai import OpenAIEmbeddings
+from config import settings
 
-
-embedding = OpenAIEmbeddings()  
-text_splitter = "recursivetextsplitter"
-embeddings_model     = "text3small"  
+EMBEDDING_MODEL = settings.EMBEDDING_MODEL
+EMBEDDING_BATCH_SIZE = 100
 
 
